@@ -1,0 +1,46 @@
+<html>
+    <title>Smiley</title>
+    
+    <body>
+        <canvas style="border: 10px solid black; background-color: rgb(209, 146, 146);" id="smiley" height="600" width="900" ></canvas>
+        <script>
+            var c = document.getElementById('smiley');
+            var ctx = c.getContext('2d')
+            ctx.beginPath();
+            ctx.arc(400,250,150,0,2*Math.PI);
+            ctx.fillStyle='red';
+            ctx.strokeStyle='black';
+            ctx.lineWidth=7;
+            ctx.stroke();
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(470,200,20,0,2*Math.PI);
+            ctx.fillStyle='white';
+            ctx.strokeStyle='black';
+            ctx.lineWidth=7;
+            ctx.stroke();
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(330,200,20,0,2*Math.PI);
+            ctx.fillStyle='white';
+            ctx.strokeStyle='black';
+            ctx.lineWidth=7;
+            ctx.stroke();
+            ctx.fill();
+
+            ctx.beginPath();
+            ctx.arc(400,260,100,0,Math.PI);
+            ctx.fillStyle='green';
+            ctx.strokeStyle='black';
+            ctx.lineWidth=7;
+            ctx.stroke();
+            ctx.fill();
+
+            ctx.font = '30px gillsans';
+            ctx.fillStyle='white';
+            ctx.fillText('Hari Haran R - 26018618', 250, 550);
+
+        </script>
+    </body>
+
+</html> 
